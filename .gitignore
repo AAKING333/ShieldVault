@@ -1,0 +1,30 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+
+# Android
+android/local.properties
+android/.gradle/
+android/.kotlin/
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/key.properties
+*.jks
+*.keystore
+
+# Logs / crash dumps
+*.log
+hs_err_pid*
+replay_pid*
+
+# Oversized debug artifact (GitHub 100 MB limit)
+artifacts/ShieldVault-arm64-debug.apk
+
+# OS
+.DS_Store
+Thumbs.db

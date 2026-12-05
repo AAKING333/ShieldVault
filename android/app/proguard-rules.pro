@@ -1,0 +1,2 @@
+-keep class net.sqlcipher.** { *; }
+-keep class com.shieldvault.app.SecureShareStore { *; }

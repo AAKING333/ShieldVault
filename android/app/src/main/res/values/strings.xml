@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShieldVault</string>
+    <color name="shieldvault_background">#080D18</color>
+    <color name="shieldvault_violet">#8B5CF6</color>
+</resources>
